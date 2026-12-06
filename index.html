@@ -23,7 +23,7 @@ a:hover{color:var(--ink);text-decoration-color:var(--ink)}
 ::selection{background:var(--ink);color:var(--paper)}
 .wrap{max-width:70rem;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
 .grid{display:grid;grid-template-columns:13.5rem minmax(0,1fr);column-gap:clamp(2rem,5vw,4.5rem)}
-.ruled{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.ruled{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .ruled>li+li{border-top:1px solid var(--rule)}
 @media (max-width:52rem){body{font-size:1.125rem}.grid{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -61,7 +61,7 @@ a:hover{color:var(--ink);text-decoration-color:var(--ink)}
 .hero{padding-top:clamp(2.25rem,6vw,4.5rem);grid-template-areas:"photo text" "contact text";grid-template-rows:auto 1fr}
 .portrait{grid-area:photo;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;margin-top:.35rem;background:var(--tint);border-radius:4px}
 .hero-text{grid-area:text;container-type:inline-size}
-.hero h1{font:600 2.5rem/1.05 var(--sans);font-size:clamp(2rem,5vw,3rem);font-size:clamp(2rem,7cqi,3rem);letter-spacing:-.03em;margin-left:-.02em}
+.hero h1{font:600 2.25rem/1.08 var(--sans);font-size:clamp(1.875rem,4.4vw,2.625rem);font-size:clamp(1.875rem,6cqi,2.625rem);letter-spacing:-.025em;margin-left:-.02em}
 .hero h1 span{white-space:nowrap}
 .role{font:500 1.0625rem/1.5 var(--sans);margin-top:1.35rem}
 .role span{display:block;font-weight:400;color:var(--soft)}
@@ -110,6 +110,7 @@ a:hover{color:var(--ink);text-decoration-color:var(--ink)}
 .sec>h2{font:600 1.375rem/1.2 var(--sans);letter-spacing:-.015em;position:sticky;top:4.75rem;align-self:start;padding-top:.35rem}
 .sec-body{max-width:47rem}
 .papers>li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1.75rem;padding:1.15rem 0 1.2rem}
+.papers>li:last-child{padding-bottom:0}
 .p-title{font:500 1.3125rem/1.28 var(--serif);text-wrap:pretty}
 .p-with{font:400 .9375rem/1.45 var(--sans);color:var(--soft);margin-top:.4rem}
 .p-venue{font-size:1.0625rem;line-height:1.45;margin-top:.2rem;font-variant-numeric:tabular-nums}
@@ -258,7 +259,7 @@ a:hover{color:var(--ink);text-decoration-color:var(--ink)}
 </section>
 
 <style>
-.media{display:grid;gap:2.1rem;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:1.5rem 0 1.6rem}
+.media{display:grid;gap:2.1rem;border-top:2px solid var(--ink);padding:1.5rem 0 0}
 .media figure{margin:0;min-width:0}
 .media img{display:block;width:100%;height:auto;border-radius:3px;background:var(--tint)}
 .media figcaption{font:400 .9375rem/1.4 var(--sans);color:var(--soft);margin-top:.65rem}
